@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+<meta name=theme-color" content="#000000">
+<style>
+body{background:linear-gradient(#000, #808080);padding:50px;height:1500px;width:1000px;font-family:system-ui,-apple-system,sans-serif;}
+h1{background:linear-gradient(#650000, #ff0000);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:50px;}
+.Button1 {
+background-image: linear-gradient(to right, #FF0000, #FFA500);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.Button1:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 69, 0, 0.45);
+}
+.Button2 {
+background-image: linear-gradient(to right, #0000FF, #7F00FF);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.Button2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 69, 0, 0.45);
+}
+.OG {
+background: linear-gradient(90deg, #00f2fe, #4facfe, #ff0844);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+</style>
+</head>
+<body>
+<h1>Addition</h1>
+<div class="Button1">
+<input id="AddNO1" type="number" placeholder="Type First Number">
+</div>
+<div class="Button2">
+<input id="AddNO2" type="number" placeholder="Type Second Number" style = >
+</div>
+<div class="OG">
+<button id="OutputShow">Output = 0</button>
+</div>
+<button onclick="AdditionOfNO()">Add</button>
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("PWA registered!"))
+      .catch(error => console.error("PWA error:", error));
+  });
+}
+</script>
+</body>
+</html>
